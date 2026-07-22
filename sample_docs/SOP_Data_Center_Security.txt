@@ -1,0 +1,31 @@
+DATA CENTER SECURITY PROCEDURES (SOP-SEC-09)
+Classification: CONFIDENTIAL - ENTERPRISE INTERNAL ONLY
+Revision: v3.4.1 | Date: April 15, 2026
+
+1. PURPOSE & SCOPE
+This document defines physical security access protocols for Enterprise Data Center Facility Alpha (EDC-A). These procedures apply to all employees, contractors, visitors, and external technicians.
+
+2. PHYSICAL ACCESS CONTROL PROTOCOLS
+2.1 Biometric Access Requirements
+All permanent staff must register a dual-factor biometric profile (3D facial scan and fingerprint) at the Security Operations Center (SOC) before access tokens are provisioned. Tokens must be worn visibly on outer clothing at all times.
+
+2.2 Visitor Log & Escort Ratios
+- Level 1 Escort (General Server Rooms): Max ratio of 1 employee to 2 visitors.
+- Level 2 Escort (Critical Core Enclosures & SAN Arrays): Max ratio of 1 employee to 1 visitor.
+- Visitors must be signed in with valid government-issued ID and issued a temporary RED badge.
+
+3. THREAT RESPONSE & SECURITY ALERT LEVELS
+3.1 Level Blue (Normal Operations)
+Standard procedures apply. Biometric checkpoints active at Outer Ring and Inner Vault gates.
+
+3.2 Level Amber (Heightened Risk / System Audit)
+All visitors are restricted from entry. Non-essential maintenance suspended. Security patrols doubled from hourly to every 30 minutes.
+
+3.3 Level Red (Active Breach / Lockout)
+The facility enters automatic lockdown. All electromagnetic locks engage. High-security vaults (Vault 101, Vault 102) seals are activated, cutting auxiliary power to door actuators. Security officers must contact the Chief Information Security Officer (CISO) and local authorities immediately.
+
+4. INCIDENT CONTACT DIRECTORY
+- Security Desk Desk line: Ext 4001
+- SOC Operations Lead (Sarah Jenkins): Ext 4005 | s.jenkins@enterprise-dc.com
+- Security Director (David Vance): Ext 4010 | d.vance@enterprise-dc.com
+- Emergency Hotline: Dial 9-911

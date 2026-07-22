@@ -1,0 +1,27 @@
+OPERATING MANUAL: CRAC SERVER COOLING UNIT XZ-500
+Manufacturer: Apex Climate Systems Inc.
+Revision: 2025-E
+
+1. TECHNICAL SPECIFICATIONS
+- Model: XZ-500 Precision Air Conditioner
+- Cooling Capacity: 50 kW (170,000 BTU/hr)
+- Operating Voltage: 460V / 3-Phase / 60Hz
+- Refrigerant Type: R-410A (Eco-Safe Charge: 8.5 kg)
+- Target Operating Airflow: 6,800 CFM
+
+2. CONTROL PANEL INTERFACE & PARAMETER SETUP
+The unit is controlled via the front-facing digital microprocessor panel.
+- To adjust setpoint: Press `Menu` -> Select `Temp Set` -> Enter target temperature in Celsius.
+- Recommended Server Room Setpoint: 21.5C (±1.5C tolerance)
+- Humidity Range Setpoint: 45% Relative Humidity (RH) (±5% tolerance)
+
+3. ERROR CODES & WARNING SYMBOLS
+The digital display flashes warning symbols when sensors exceed defined operating thresholds:
+- Code E-10 (Low Air Flow Warning): Filter saturated. Unit automatically ramps blower fan speed to 100%. Replace filter immediately.
+- Code E-11 (High Head Pressure): Condenser coil temperature exceeded 65C. Unit shuts down compressor to prevent valve rupture. Check external coolant fluid loop.
+- Code E-12 (Condensate Pan Overflow): Float switch triggered. Drain pipe blocked. Clean dust blockages from primary collection tray.
+
+4. PREVENTATIVE MAINTENANCE SCHEDULE
+- Filter Inspection: Verify filter static pressure drop weekly. Replace every 60 days using Merv-13 standard pleated filters.
+- Evaporator Coil Audit: Clean with mild detergent twice per calendar year.
+- Compressor Oil Level: Inspect sight glass quarterly. Oil level should fill exactly 50% of the sight glass display during active operation.
